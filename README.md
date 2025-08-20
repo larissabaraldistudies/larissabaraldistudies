@@ -1,4 +1,4 @@
-# 👩‍💻 Larissa Baraldi Rodrigues | QA Engineer
+# 👩‍💻 Larissa Baraldi Rodrigues | QA
 
 Welcome to my QA space! Here you'll find my testing projects, automation scripts, and learning journey.
 
